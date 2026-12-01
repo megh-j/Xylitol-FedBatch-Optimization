@@ -1,0 +1,4 @@
+Strategy,Final_Total_Biomass_g,Final_Biomass_Conc_gL,Final_Substrate_Conc_gL,Peak_Substrate_Conc_gL,Final_Volume_L,Biomass_Produced_g,Biomass_Productivity_gh,Yield_on_Substrate_Supplied,Mass_Balance_Error_pct,Residual_Xylose_g,Xylose_Supplied_g,Xylose_Consumed_g,Pct_Xylose_Consumed,Est_Xylitol_065_g
+Constant,7.33,3.67,128.77,128.77,2.0,6.33,0.264,0.0198,1.155,257.54,320.0,62.46,19.5,40.6
+Linear,11.62,5.83,106.8,106.8,1.994,10.62,0.442,0.0334,0.828,212.93,318.13,105.2,33.1,68.4
+Exponential,19.48,9.81,66.65,66.65,1.985,18.48,0.77,0.0586,0.811,132.31,315.52,183.21,58.1,119.1
