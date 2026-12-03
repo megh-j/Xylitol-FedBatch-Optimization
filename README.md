@@ -20,7 +20,7 @@ Microbial xylitol production from xylose using *Candida tropicalis* offers a gre
 
 ---
 
-## 📄 Project Report
+## Project Report
 
 For full details on kinetic modeling, Solver optimization, time-course trajectories, limitations, and references, see the technical report included in this repository:
 
