@@ -13,7 +13,7 @@
 
 ---
 
-## 📌 Overview
+## Overview
 
 Microbial xylitol production from xylose using *Candida tropicalis* offers a greener alternative to chemical catalytic hydrogenation under mild operating conditions, while avoiding substrate inhibition when feed rate is properly controlled. Using kinetic parameters from **Feng et al. (2024)** (*Scientific Reports*, 14:25928) in a Haldane substrate-inhibition model ($T_{\text{end}} = 24\text{ h}$, 160 Euler steps, $\Delta t = 0.15\text{ h}$, equal total feed volume $V_{\text{feed}} = 1.0\text{ L}$), this project compares **constant**, **linear**, and **exponential** feeding profiles alongside a 300-run simulation dataset and Python machine learning models.
 
@@ -24,12 +24,12 @@ Microbial xylitol production from xylose using *Candida tropicalis* offers a gre
 
 For full details on kinetic modeling, Solver optimization, time-course trajectories, limitations, and references, see the technical report included in this repository:
 
-👉 **[Read the Project Report (`Xylitol_Comparison_Report.pdf`)](./Xylitol_Comparison_Report.pdf)**
+**[Read the Project Report (`Xylitol_Comparison_Report.pdf`)](./Xylitol_Comparison_Report.pdf)**
 
 
 ---
 
-## 📊 Workflow & Simulation Highlights
+## Workflow & Simulation Highlights
 
 * **Haldane Substrate Inhibition Modeling:** Models specific growth rate with substrate inhibition ($\mu = \mu_{\max} S / (K_s + S + S^2 / K_i)$) so high xylose concentrations slow cell growth rather than overestimating uptake.
 * **Equal-Volume Strategy Comparison:** Fixes total fed volume at $1.0\text{ L}$ ($V_0 = 1.0\text{ L}$ to $V_{\max} = 2.0\text{ L}$ over $24\text{ h}$) across **Constant**, **Linear** ($F_0 = 0\text{ L/h}$), and **Exponential** ($\mu_{\text{set}} = 0.20\text{ h}^{-1}$) feeding profiles.
@@ -37,7 +37,7 @@ For full details on kinetic modeling, Solver optimization, time-course trajector
 
 ---
 
-## 📈 Strategy Comparison ($T_{\text{end}} = 24\text{ h}$, $K_i = 95\text{ g/L}$)
+## Strategy Comparison ($T_{\text{end}} = 24\text{ h}$, $K_i = 95\text{ g/L}$)
 
 | Strategy | Final Biomass (g) | Final $X$ (g/L) | Final $S$ (g/L) | Residual Xylose (g) | % Xylose Consumed | Est. Xylitol at 0.65 g/g (g) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -47,7 +47,7 @@ For full details on kinetic modeling, Solver optimization, time-course trajector
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Category | Tools & Libraries |
 | :--- | :--- |
@@ -58,7 +58,7 @@ For full details on kinetic modeling, Solver optimization, time-course trajector
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 Xylitol-FedBatch-Optimization/
@@ -73,7 +73,7 @@ Xylitol-FedBatch-Optimization/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. **Clone the repository**
    ```bash
